@@ -1,2 +1,4 @@
+# Local dossier output from `MAKEFUN_OUTPUT_DIR=out node main.ts` — never committed.
 out/
 out2/
+node_modules/
